@@ -1,5 +1,3 @@
-# Content layout guidelines
-
 ## Headings
 
 * `h1` is reserved for the page's main title. This is automatically added by Hugo if you set a `title` attribute in the page's front matter. This is for [screen-reader compatibility](https://webaim.org/techniques/semanticstructure/).
